@@ -1,0 +1,24 @@
+# Local databases and backups
+*.db
+*.db-journal
+*.sqlite
+*.bak
+*.pst
+*.ost
+*.msg
+*.eml
+
+# Environment & temporary files
+*.tmp
+*.temp
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
+.idea/
+*.log
+
+# OS generated
+Thumbs.db
+Desktop.ini
+.DS_Store
